@@ -1,193 +1,77 @@
-<p align="center">
-  <img src="./assets/hero/hero.svg" alt="Mostafa Ahdy - Cybersecurity & Full-Stack Developer" width="100%">
-</p>
-
-<p align="center">
-  <a href="https://github.com/mostafaahdy">
-    <img src="https://img.shields.io/badge/GitHub-Profile-111827?style=for-the-badge&logo=github&logoColor=white">
-  </a>
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a>
-  <a href="mailto:mostafaahdy@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
-  </a>
-</p>
-
-# Hey, I'm Mostafa 👋
-
-I'm **Mostafa Ahdy**, a **Business Information Systems graduate** interested in **Cybersecurity, Full-Stack Development, and Software Engineering**.
-
-I enjoy building applications, understanding how systems work, solving technical problems, and continuously improving my development and security skills.
-
-My background combines **software development, databases, networking, and cybersecurity**.
-
----
-
-## 👨‍💻 About Me
-
-* 🎓 Business Information Systems Graduate
-* 🔐 Cybersecurity Enthusiast & Bug Hunter
-* 💻 Full-Stack Developer
-* ⚛️ React Frontend Developer
-* ⚙️ .NET Backend Developer
-* 🐍 Python Developer
-* 🐧 Linux / Kali Linux
-* 🌐 Networking & Troubleshooting
-* 🗄️ SQL Server & PostgreSQL
-* 🚀 Always learning and building
-
----
-
-## 🛡️ Cybersecurity
-
-I'm interested in **Web Security, Vulnerability Research, and Bug Hunting**.
-
-### Security Skills
-
-`Linux` · `Kali Linux` · `Nmap` · `Burp Suite` · `Web Security` · `Bug Hunting`
-
-I enjoy understanding applications from both sides:
-
-**How to build them → How to secure them.**
-
----
-
-## 💻 Full-Stack Development
-
-I work across both frontend and backend development.
-
-### Frontend
-
-`React` · `JavaScript` · `HTML` · `CSS`
-
-### Backend
-
-`C#` · `.NET` · `ASP.NET Core` · `Entity Framework Core` · `LINQ` · `REST APIs`
-
-### Databases
-
-`SQL Server` · `PostgreSQL` · `SQL`
-
-### Programming
-
-`C#` · `Python` · `JavaScript` · `SQL`
-
-### Tools
-
-`Git` · `GitHub` · `Visual Studio` · `VS Code` · `SSMS`
-
----
-
-# ⭐ Featured Project
-
-## طبطبه — Tbtba
-
-**Digital Support Platform**
-
-طبطبه is a digital platform designed to provide a supportive digital environment for children and families.
-
-### My Role
-
-**Full-Stack Developer**
-
-I worked on both the **Frontend and Backend** of the project.
-
-### Frontend
-
-* Built user interfaces using **React**
-* Created reusable components
-* Connected frontend components with backend APIs
-* Worked on user flows and responsive interfaces
-
-### Backend
-
-* Developed backend services using **ASP.NET Core / .NET**
-* Built and consumed REST APIs
-* Worked with **Entity Framework Core**
-* Used **LINQ** for database operations
-* Worked with database integration
-
-### Technology Stack
-
-`React` · `JavaScript` · `C#` · `.NET` · `ASP.NET Core` · `Entity Framework Core` · `SQL Server`
-
----
-
-## 🔧 Other Technologies
-
-```text
-Frontend       → React, JavaScript, HTML, CSS
-Backend        → C#, .NET, ASP.NET Core
-Database       → SQL Server, PostgreSQL
-Security       → Kali Linux, Nmap, Burp Suite
-Programming    → Python, C#, JavaScript, SQL
-Tools          → Git, GitHub, Visual Studio, VS Code, SSMS
-Networking     → TCP/IP, Routers, Switches, Servers
-```
-
----
-
-# 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mostafaahdy&show_icons=true&theme=tokyonight&hide_border=true" width="49%">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mostafaahdy&theme=tokyonight&hide_border=true" width="49%">
-</p>
-
----
-
-# 🐍 Contribution Trail
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/mostafaahdy/mostafaahdy/output/github-contribution-grid-snake-dark.svg" alt="Mostafa's GitHub Contribution Snake" width="100%">
-</p>
-
----
-
-# 🎯 Currently Learning
-
-* Advanced .NET Development
-* Web Application Security
-* Cybersecurity
-* Backend Architecture
-* Database Design
-* Full-Stack Development
-* Networking
-* Secure Software Development
-
----
-
-# 🚀 What I'm Interested In
-
-I'm interested in building **secure and scalable applications** while continuously improving my knowledge in cybersecurity.
-
-I like working at the intersection of:
-
-**Software Development × Cybersecurity × Networking**
-
----
-
-## 📫 Connect With Me
-
-<p align="center">
-
-<a href="https://github.com/mostafaahdy">
-  <img src="https://img.shields.io/badge/GitHub-mostafaahdy-181717?style=for-the-badge&logo=github">
+<a href="https://mostafaahdy.github.io">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.webp">
+    <img src="./assets/banner-light.webp" width="100%" alt="Mostafa Ahdy, cybersecurity and IT infrastructure specialist">
+  </picture>
 </a>
 
-<a href="https://www.linkedin.com/">
-  <img src="https://img.shields.io/badge/LinkedIn-Mostafa%20Ahdy-0A66C2?style=for-the-badge&logo=linkedin">
-</a>
-
-<a href="mailto:mostafaahdy@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail">
-</a>
-
-</p>
-
----
+<h3 align="center">I find the weak points in systems, and build the networks and servers that hold up.</h3>
 
 <p align="center">
-  <strong>Building software. Learning cybersecurity. Securing what I build. 🚀</strong>
+  <a href="https://mostafaahdy.github.io"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://mostafaahdy.github.io/#projects"><b>Work</b></a> &nbsp;·&nbsp;
+  <a href="https://mostafaahdy.github.io/#lab"><b>Try the lab</b></a> &nbsp;·&nbsp;
+  <a href="mailto:mostafaahdy@gmail.com"><b>Email me</b></a>
 </p>
+
+I'm Mostafa, a Business Information Systems graduate who works on infrastructure and tests its security. I learn how a system works, look for where it breaks, then make it stronger.
+
+## From the application down to the rack
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./assets/web.svg" width="100%" alt="A login page next to its captured request">
+      <h3>Web applications</h3>
+      <p>Testing based on the OWASP Top 10, from login and access control to injection and misconfiguration.</p>
+      <p><sub><b>Burp Suite, OWASP ZAP, SQLmap</b></sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/firewall.svg" width="100%" alt="A firewall letting allowed traffic through and stopping the rest">
+      <h3>Network security</h3>
+      <p>Reconnaissance, enumeration and vulnerability assessment, then firewall policy that closes the gaps.</p>
+      <p><sub><b>Nmap, Metasploit, Wireshark, FortiGate</b></sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./assets/network.svg" width="100%" alt="Computers connected through a network switch">
+      <h3>Network engineering</h3>
+      <p>Routing, switching, VLANs, PoE and wireless for company offices and branches.</p>
+      <p><sub><b>Cisco, Huawei, HPE Aruba Instant On</b></sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/rack.svg" width="100%" alt="Two server racks with patch panels">
+      <h3>Servers and systems</h3>
+      <p>Racks and patch panels, Windows and Linux servers, Active Directory, backup and virtualization.</p>
+      <p><sub><b>Windows Server, Ubuntu Server, VMware, PowerShell</b></sub></p>
+    </td>
+  </tr>
+</table>
+
+## See it in motion
+
+<a href="https://mostafaahdy.github.io"><img src="./assets/tour.webp" width="100%" alt="A quick tour of mostafaahdy.github.io"></a>
+
+The site runs in English and Arabic, light and dark. Its lab lets you sort a messy rack, switch firewall rules on and off, and type in a small terminal.
+
+## Tools
+
+| Area | What I use |
+| :-- | :-- |
+| **Security testing** | Kali Linux, Burp Suite, OWASP ZAP, Nmap, Metasploit, SQLmap, FFUF, Gobuster, Hydra, Hashcat |
+| **Networking** | Cisco, Huawei, HPE Aruba, FortiGate |
+| **Systems** | Windows Server, Active Directory, Ubuntu Server, VMware, PowerShell, Bash |
+| **Monitoring** | Wireshark, PRTG, Zabbix, PuTTY |
+
+## I also write software
+
+Knowing how an application is built helps me test it. I work with C#, ASP.NET Core, Entity Framework Core, React, JavaScript, Python, SQL Server and PostgreSQL.
+
+**Tabtaba** is a digital support platform for children and families. I worked on it as a full-stack developer, on the React frontend and the ASP.NET Core backend.
+
+## Work with me
+
+Need a network set up, a server room put in order, or an application tested? **[Send me an email](mailto:mostafaahdy@gmail.com)** and tell me what you need.
+
+<sub>All security testing is done with the system owner's permission and within an agreed scope.</sub>
