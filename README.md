@@ -11,7 +11,7 @@
   <a href="https://mostafaahdy.github.io"><b>Portfolio</b></a> &nbsp;·&nbsp;
   <a href="https://mostafaahdy.github.io/#projects"><b>Work</b></a> &nbsp;·&nbsp;
   <a href="https://mostafaahdy.github.io/#lab"><b>Try the lab</b></a> &nbsp;·&nbsp;
-  <a href="mailto:mostafaahdy@gmail.com"><b>Email me</b></a>
+  <a href="mailto:mostafaahdy10@gmail.com"><b>Email me</b></a>
 </p>
 
 I'm Mostafa, a Business Information Systems graduate who works on infrastructure and tests its security. I learn how a system works, look for where it breaks, then make it stronger.
@@ -72,6 +72,6 @@ Knowing how an application is built helps me test it. I work with C#, ASP.NET Co
 
 ## Work with me
 
-Need a network set up, a server room put in order, or an application tested? **[Send me an email](mailto:mostafaahdy@gmail.com)** and tell me what you need.
+Need a network set up, a server room put in order, or an application tested? **[Send me an email](mailto:mostafaahdy10@gmail.com)** and tell me what you need.
 
 <sub>All security testing is done with the system owner's permission and within an agreed scope.</sub>
